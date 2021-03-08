@@ -1,0 +1,1 @@
+![Link to our UML Diagram: also in our README](https://github.com/Bob-Loth/csc-307/blob/dev/documentation/UML-Diagram.png)
