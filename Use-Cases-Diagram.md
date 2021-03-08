@@ -1,0 +1,1 @@
+![Link to our Use Cases Diagram: also found in README](https://github.com/Bob-Loth/csc-307/blob/dev/documentation/Use-Cases(1).png)
